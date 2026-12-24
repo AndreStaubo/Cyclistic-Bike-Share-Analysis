@@ -1,0 +1,15 @@
+SELECT ride_id, started_at, ended_at, member_casual
+FROM Cyclistic.all_trips
+WHERE started_at < '2025-12-01'
+   OR started_at >= '2026-12-01';
+
+SELECT COUNT(*) AS missing_info
+FROM Cyclistic.all_trips
+WHERE started_at IS NULL
+   OR ended_at IS NULL
+   OR member_casual IS NULL;
+
+SELECT COUNT(*) AS bad_length
+FROM Cyclistic.all_trips
+WHERE TIMESTAMP_DIFF(ended_at, started_at, MINUTE) < 1
+   OR TIMESTAMP_DIFF(ended_at, started_at, MINUTE) > 1440;
