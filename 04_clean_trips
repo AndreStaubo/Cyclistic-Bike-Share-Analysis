@@ -1,3 +1,5 @@
+-- 1st Clean check found rides outside the date range, 2nd Checked if there was any missing data, 3rd Found rides that were too short or long.
+
 SELECT ride_id, started_at, ended_at, member_casual
 FROM Cyclistic.all_trips
 WHERE started_at < '2025-12-01'
