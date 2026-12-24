@@ -1,0 +1,8 @@
+-- Started analyzing data to create results that I saved to google sheets. Here I compared members vs casual average ride lengths.
+
+SELECT
+  member_casual,
+  COUNT(*) AS rides,
+  ROUND(AVG(ride_length_min), 1) AS avg_minutes
+FROM Cyclistic.clean_trips
+GROUP BY member_casual;
