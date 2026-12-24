@@ -1,0 +1,9 @@
+-- Found each month with both members and casuals to show which months had most riders
+
+SELECT
+  month,
+  member_casual,
+  COUNT(*) AS rides
+FROM Cyclistic.clean_trips
+GROUP BY month, member_casual
+ORDER BY month, member_casual;
