@@ -34,4 +34,6 @@ Question-How do annual members and casual riders use Cyclistic bikes differently
 - I named March with a dash by mistake and broke queries. I needed to rename it.
 - The ride_id was saved as an integer in October and November which stopped me from combining those months. Needed to change it to string for it to work.
 
+All SQL Queries are in repo folder
+
 Used Claude as a guide for debugging and feedback
