@@ -1,0 +1,65 @@
+-- Checked each months dates and row count
+
+SELECT SUM (total_rides)
+FROM
+
+(Select 'dec_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.dec_2025
+
+UNION ALL
+
+Select 'jan_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.jan_2026
+
+UNION ALL
+
+Select 'feb_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.feb_2026
+
+UNION ALL
+
+Select 'march_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.march_2026
+
+UNION ALL
+
+Select 'april_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.april_2026
+
+UNION ALL
+
+Select 'may_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.may_2026
+
+UNION ALL
+
+Select 'june_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.june_2026
+
+UNION ALL
+
+Select 'july_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.july_2026
+
+UNION ALL
+
+Select 'aug_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.aug_2026
+
+UNION ALL
+
+Select 'sept_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.sept_2026
+
+UNION ALL
+
+Select 'oct_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.oct_2026
+
+UNION ALL
+
+Select 'nov_2025' as MONTH, COUNT(*) AS total_rides, MIN(started_at) AS first_Ride, MAX(started_at) AS last_ride
+FROM Cyclistic.nov_2026)
+
+
+
