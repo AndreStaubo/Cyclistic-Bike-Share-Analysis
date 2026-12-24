@@ -1,0 +1,9 @@
+-- Found each day of the week along with members and casuals to see which days they rode most
+
+SELECT
+  day_of_week,
+  member_casual,
+  COUNT(*) AS rides
+FROM Cyclistic.clean_trips
+GROUP BY day_of_week, member_casual
+ORDER BY rides DESC;
