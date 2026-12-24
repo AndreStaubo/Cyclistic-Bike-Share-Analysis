@@ -1,0 +1,15 @@
+-- Created new table with clean data
+
+CREATE OR REPLACE TABLE Cyclistic.clean_trips AS
+SELECT
+  *,
+  TIMESTAMP_DIFF(ended_at, started_at, MINUTE) AS ride_length_min,
+  FORMAT_TIMESTAMP('%A', started_at) AS day_of_week,
+  FORMAT_TIMESTAMP('%Y-%m', started_at) AS month
+FROM Cyclistic.all_trips
+WHERE started_at >= '2025-12-01'
+  AND started_at < '2026-12-01'
+  AND started_at IS NOT NULL
+  AND ended_at IS NOT NULL
+  AND member_casual IS NOT NULL
+  AND TIMESTAMP_DIFF(ended_at, started_at, MINUTE) BETWEEN 1 AND 1440;
