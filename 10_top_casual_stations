@@ -1,0 +1,11 @@
+-- Found which stations had the most rides
+
+SELECT
+  start_station_name,
+  COUNT(*) AS rides
+FROM Cyclistic.clean_trips
+WHERE member_casual = 'casual'
+  AND start_station_name IS NOT NULL
+GROUP BY start_station_name
+ORDER BY rides DESC
+LIMIT 10;
