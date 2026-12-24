@@ -1,0 +1,9 @@
+-- Compared both groups usage with electric bikes and traditional ones
+
+SELECT
+  rideable_type,
+  member_casual,
+  COUNT(*) AS rides
+FROM Cyclistic.clean_trips
+GROUP BY rideable_type, member_casual
+ORDER BY rides DESC;
