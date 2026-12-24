@@ -1,0 +1,9 @@
+-- Changed ride_id from integer to string to all months match
+
+CREATE OR REPLACE TABLE Cyclistic.oct_2026 AS
+SELECT * REPLACE(CAST(ride_id AS STRING) AS ride_id)
+FROM Cyclistic.oct_2026;
+
+CREATE OR REPLACE TABLE Cyclistic.nov_2026 AS
+SELECT * REPLACE(CAST(ride_id AS STRING) AS ride_id)
+FROM Cyclistic.nov_2026;
