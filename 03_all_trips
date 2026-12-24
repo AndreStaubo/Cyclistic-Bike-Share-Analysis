@@ -1,0 +1,52 @@
+-- Combine all tables together 
+
+CREATE TABLE `Cyclistic.all_trips` AS 
+
+SELECT * 
+
+FROM Cyclistic.dec_2025 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.jan_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.feb_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.march_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.april_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.may_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.june_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.july_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.aug_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.sept_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.oct_2026 UNION ALL
+
+SELECT * 
+
+FROM Cyclistic.nov_2026 
+
